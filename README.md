@@ -2,14 +2,14 @@
 > **Account migration notice:** This is the new official home of this project.
 > The previous GitHub account (**naxci1**) was suspended without notice on
 > 2026-10-30 (appeal submitted). All releases, updates and support for this
-> project now continue on this account (**naxci1-new**). If you followed this
+> project now continue on this account (**naxci1-ai**). If you followed this
 > project under the old account - you are in the right place.
 
 
 # SLP Launcher Lite
 
-[![Download SLP Launcher Lite](https://img.shields.io/badge/%E2%AC%87_Download-SLP_Lite.exe-2fa06b?style=for-the-badge)](https://github.com/naxci1-new/SLP-Launcher-Lite/releases/latest)
-[![Release](https://img.shields.io/badge/release-v1.8.3-4488d4?style=for-the-badge)](https://github.com/naxci1-new/SLP-Launcher-Lite/releases/tag/v1.8.3)
+[![Download SLP Launcher Lite](https://img.shields.io/badge/%E2%AC%87_Download-SLP_Lite.exe-2fa06b?style=for-the-badge)](https://github.com/naxci1-ai/SLP-Launcher-Lite/releases/latest)
+[![Release](https://img.shields.io/badge/release-v1.8.3-4488d4?style=for-the-badge)](https://github.com/naxci1-ai/SLP-Launcher-Lite/releases/tag/v1.8.3)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-23252b?style=for-the-badge)](#requirements)
 
 **A compact, 3D-styled companion launcher & live monitor for Topaz Video AI's SLP (Starlight Precision) model — Windows, installed app with built-in auto-update.**
@@ -79,9 +79,9 @@ All of this in a compact app with a dark 3D-styled interface — a standard Wind
 
 ## Download & install
 
-[![Download SLP Launcher Lite](https://img.shields.io/badge/%E2%AC%87_Download-SLP_Lite.exe-2fa06b?style=for-the-badge)](https://github.com/naxci1-new/SLP-Launcher-Lite/releases/latest)
+[![Download SLP Launcher Lite](https://img.shields.io/badge/%E2%AC%87_Download-SLP_Lite.exe-2fa06b?style=for-the-badge)](https://github.com/naxci1-ai/SLP-Launcher-Lite/releases/latest)
 
-1. Download the latest installer from the [**Releases**](https://github.com/naxci1-new/SLP-Launcher-Lite/releases) page — direct link: **[SLP_Lite_Setup_v1.8.3.exe](https://github.com/naxci1-new/SLP-Launcher-Lite/releases/download/v1.8.3/SLP_Lite_Setup_v1.8.3.exe)**.
+1. Download the latest installer from the [**Releases**](https://github.com/naxci1-ai/SLP-Launcher-Lite/releases) page — direct link: **[SLP_Lite_Setup_v1.8.3.exe](https://github.com/naxci1-ai/SLP-Launcher-Lite/releases/download/v1.8.3/SLP_Lite_Setup_v1.8.3.exe)**.
 2. Run it — a standard wizard installs the app to Program Files and creates desktop & Start Menu shortcuts.
 3. Done. Future updates arrive **in-app**: the header button turns red **Update!** when a new release is published — one click installs it silently, no manual re-download.
 
@@ -349,11 +349,11 @@ No — Windows only for now.
 
 ## Feedback & issues
 
-[![Open Issues](https://img.shields.io/badge/Issues-report_&_request-4488d4?style=flat-square)](https://github.com/naxci1-new/SLP-Launcher-Lite/issues)
+[![Open Issues](https://img.shields.io/badge/Issues-report_&_request-4488d4?style=flat-square)](https://github.com/naxci1-ai/SLP-Launcher-Lite/issues)
 
 If you find a bug, or have an idea, feature request or any feedback, please open an issue — it is the fastest way to reach the developer:
 
-👉 **[github.com/naxci1-new/SLP-Launcher-Lite/issues](https://github.com/naxci1-new/SLP-Launcher-Lite/issues)**
+👉 **[github.com/naxci1-ai/SLP-Launcher-Lite/issues](https://github.com/naxci1-ai/SLP-Launcher-Lite/issues)**
 
 When reporting a problem, please include:
 
