@@ -18,6 +18,12 @@
 > Simple, clean UI with a 3D design and zero-configuration defaults:
 > press **Launch**, watch the live render monitor, collect finished files from the history.
 
+> [!IMPORTANT]
+> **Topaz Video AI 1.8 or newer?** This app supports Topaz Video AI **up to
+> version 1.7.2**. For Topaz 1.8 you need the new app with **SLP and SLF-3
+> support** — **[SLP & SLF3 Booster](https://github.com/naxci1-ai/SLP-SLF3-Booster)**. It is a separate
+> application; for Topaz versions after 1.7.2 use that one.
+
 ---
 
 ## Table of contents
@@ -73,7 +79,7 @@ All of this in a compact app with a dark 3D-styled interface — a standard Wind
 ## Requirements
 
 - **Windows 10 / 11 x64**
-- **[Topaz Video AI](https://www.topazlabs.com/topaz-video-ai)** installed, with the **SLP (Starlight Precision) model** downloaded
+- **[Topaz Video AI](https://www.topazlabs.com/topaz-video-ai)** installed — **version 1.7.2 or older** (Topaz 1.8+ needs the separate **SLP & SLF3 Booster** app, see the note above) — with the **SLP (Starlight Precision) model** downloaded
 - An **NVIDIA GPU** (the overrides and the cuDNN patcher target CUDA/NVIDIA setups; ~8–16 GB VRAM class is where tuning matters most)
 - No Python needed — everything is bundled in the app
 
